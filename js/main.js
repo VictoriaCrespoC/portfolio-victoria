@@ -34,6 +34,10 @@ cheatsheetsNav();
 
 //insertar tarjetas en Recursos:
 import resourcesGenerator from "./utils/resourcesGenerator.js";
-//resourcesGenerator();
 resourcesGenerator();
+
+
+//formulario + asincronia
+import contacto from "./utils/contacto.js";
+contacto();
 

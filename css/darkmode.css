@@ -215,7 +215,7 @@ body.darkmode .skill-tag{
 /*DARKMODE DE CHEATSHEETS*/
 body.darkmode .cheatsheet-nav {
   background-color: var(--dark-accent);
-  border-color: var(--dark-accent);
+
 }
 
 body.darkmode .cheat-card{
